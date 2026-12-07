@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact Us — 4-U Online Shopping Mall</title>
+<meta name="description" content="Get in touch with 4-U Online Shopping Mall — call, WhatsApp, or visit us in Takoradi."/>
+<meta name="theme-color" content="#0B1F3A"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --navy:#0B1F3A;--gold:#F5A623;--gold-lt:#FDE9BF;--teal:#00B4A6;
+  --red:#E63946;--bg:#F0F4F8;--white:#FFFFFF;--text:#1A2B3C;
+  --muted:#6B7E90;--border:#D8E3EE;--radius:14px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+
+header.pagehead{background:var(--navy);padding:20px 24px;display:flex;align-items:center;justify-content:space-between}
+.pagehead a.logo{font-family:'Syne',sans-serif;font-size:19px;font-weight:800;color:#fff;text-decoration:none}
+.pagehead a.logo span{color:var(--gold)}
+.pagehead a.back{color:rgba(255,255,255,0.75);text-decoration:none;font-size:13px;font-weight:600}
+.pagehead a.back:hover{color:var(--gold)}
+
+.hero{background:linear-gradient(145deg,#0B1F3A,#162E55);padding:52px 24px 60px;text-align:center;color:#fff}
+.hero h1{font-family:'Syne',sans-serif;font-size:clamp(28px,5vw,42px);font-weight:800;margin-bottom:12px}
+.hero h1 span{color:var(--gold)}
+.hero p{color:rgba(255,255,255,0.75);font-size:15px;max-width:520px;margin:0 auto}
+
+main{max-width:760px;margin:-32px auto 0;padding:0 20px 60px}
+
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.contact-card{background:var(--white);border-radius:var(--radius);padding:24px 18px;text-align:center;box-shadow:0 8px 24px rgba(11,31,58,0.06);text-decoration:none;color:var(--text);transition:transform 0.15s}
+.contact-card:hover{transform:translateY(-3px)}
+.contact-card .icon{width:46px;height:46px;border-radius:12px;background:var(--gold-lt);display:flex;align-items:center;justify-content:center;font-size:20px;margin:0 auto 12px}
+.contact-card h3{font-family:'Syne',sans-serif;font-size:14px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.contact-card p{font-size:12.5px;color:var(--muted)}
+
+.card{background:var(--white);border-radius:var(--radius);box-shadow:0 12px 40px rgba(11,31,58,0.08);padding:36px 32px;margin-bottom:24px}
+.card h2{font-family:'Syne',sans-serif;font-size:20px;font-weight:800;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.card h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.card p{font-size:14.5px;color:var(--text);margin-bottom:12px}
+.card p:last-child{margin-bottom:0}
+
+.hours-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px}
+.hours-row:last-child{border-bottom:none}
+.hours-row span:first-child{color:var(--muted)}
+.hours-row span:last-child{font-weight:600;color:var(--navy)}
+
+footer{background:var(--navy);color:rgba(255,255,255,0.6);padding:28px 24px;text-align:center;font-size:12.5px}
+footer a{color:var(--gold);text-decoration:none}
+
+@media(max-width:600px){.contact-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="pagehead">
+  <a class="logo" href="/"><span>4-U</span> Mall</a>
+  <a class="back" href="/">← Back to Shop</a>
+</header>
+
+<div class="hero">
+  <h1>Get in <span>Touch</span></h1>
+  <p>Got a question about an order, a product, or a delivery? We're one message away.</p>
+</div>
+
+<main>
+  <div class="contact-grid">
+    <a class="contact-card" href="tel:0547473696">
+      <div class="icon">📞</div>
+      <h3>Call Us</h3>
+      <p>0547 473 696</p>
+    </a>
+    <a class="contact-card" href="https://wa.me/233547473696" target="_blank">
+      <div class="icon">💬</div>
+      <h3>WhatsApp</h3>
+      <p>Fastest response</p>
+    </a>
+    <a class="contact-card" href="mailto:4ushoppingmall@gmail.com">
+      <div class="icon">✉️</div>
+      <h3>Email</h3>
+      <p>4ushoppingmall@gmail.com</p>
+    </a>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Business Hours</h2>
+    <div class="hours-row"><span>Monday – Saturday</span><span>8:00 AM – 6:00 PM</span></div>
+    <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+    <div class="hours-row"><span>WhatsApp orders</span><span>Answered daily</span></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Our Location</h2>
+    <p>I Adu-Bankyease Road, Takoradi, Western Region, Ghana.</p>
+    <p>Most orders around Takoradi go out same-day. If you're further out, just drop us a WhatsApp message first and we'll sort out the delivery cost before anything is dispatched.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Order &amp; Product Questions</h2>
+    <p>Already placed an order? Have the reference handy and ping us on WhatsApp — quickest way to get an answer. Just want to check stock or ask about a product? Call or email works too.</p>
+  </div>
+</main>
+
+<footer>
+  © 2026 4-U Online Shopping Mall. All rights reserved. · <a href="/about.html">About Us</a>
+</footer>
+
+</body>
+</html>
